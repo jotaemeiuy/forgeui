@@ -4,6 +4,7 @@ members = [
     "crates/forgeui-model",
     "crates/forgeui-widgets",
     "crates/forgeui-validation",
+    "crates/forgeui-core",
 ]
 resolver = "3"
 

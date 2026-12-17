@@ -1463,6 +1463,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "forgeui-core"
+version = "0.1.0"
+dependencies = [
+ "forgeui-model",
+ "forgeui-validation",
+ "forgeui-widgets",
+]
+
+[[package]]
 name = "forgeui-model"
 version = "0.1.0"
 dependencies = [

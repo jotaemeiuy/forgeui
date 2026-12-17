@@ -1,0 +1,9 @@
+[package]
+name = "forgeui-core"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+forgeui-model = { path = "../forgeui-model" }
+forgeui-widgets = { path = "../forgeui-widgets" }
+forgeui-validation = { path = "../forgeui-validation" }
