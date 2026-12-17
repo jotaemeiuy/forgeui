@@ -1,8 +1,6 @@
-
 use gpui::{
-    App, AppContext, Bounds, Context, IntoElement, ParentElement,
-    QuitMode, Render, SharedString, Styled, TaskExt, Window,
-    WindowBounds, WindowOptions, div, px, rgb, size,
+    App, AppContext, Bounds, Context, IntoElement, ParentElement, QuitMode, Render, SharedString,
+    Styled, TaskExt, Window, WindowBounds, WindowOptions, div, px, rgb, size,
 };
 
 use gpui_platform::application;
@@ -12,11 +10,7 @@ struct ForgeUI {
 }
 
 impl Render for ForgeUI {
-    fn render(
-        &mut self,
-        _window: &mut Window,
-        _cx: &mut Context<Self>,
-    ) -> impl IntoElement {
+    fn render(&mut self, _window: &mut Window, _cx: &mut Context<Self>) -> impl IntoElement {
         div()
             .size_full()
             .flex()
@@ -26,21 +20,13 @@ impl Render for ForgeUI {
             .gap_4()
             .bg(rgb(0x1e1e2e))
             .text_color(rgb(0xcdd6f4))
-            .child(
-                div()
-                    .text_3xl()
-                    .child("ForgeUI")
-            )
-            .child(
-                div()
-                    .text_lg()
-                    .child(self.message.clone())
-            )
+            .child(div().text_3xl().child("ForgeUI"))
+            .child(div().text_lg().child(self.message.clone()))
             .child(
                 div()
                     .text_sm()
                     .text_color(rgb(0x89b4fa))
-                    .child("Visual GPUI Designer")
+                    .child("Visual GPUI Designer"),
             )
     }
 }
@@ -49,17 +35,11 @@ fn main() {
     application()
         .with_quit_mode(QuitMode::LastWindowClosed)
         .run(|cx: &mut App| {
-            let bounds = Bounds::centered(
-                None,
-                size(px(1100.0), px(750.0)),
-                cx,
-            );
+            let bounds = Bounds::centered(None, size(px(1100.0), px(750.0)), cx);
 
             cx.open_window(
                 WindowOptions {
-                    window_bounds: Some(
-                        WindowBounds::Windowed(bounds)
-                    ),
+                    window_bounds: Some(WindowBounds::Windowed(bounds)),
                     ..Default::default()
                 },
                 |_, cx| {
