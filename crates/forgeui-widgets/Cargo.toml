@@ -1,0 +1,9 @@
+
+[package]
+name = "forgeui-widgets"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+forgeui-model = { path = "../forgeui-model" }
+serde = { version = "1", features = ["derive"] }

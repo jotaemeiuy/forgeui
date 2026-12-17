@@ -1,8 +1,10 @@
 
 [workspace]
-members = ["crates/forgeui-model"]
+members = [
+    "crates/forgeui-model",
+    "crates/forgeui-widgets",
+]
 resolver = "3"
-
 [package]
 name = "forgeui"
 version = "0.1.0"

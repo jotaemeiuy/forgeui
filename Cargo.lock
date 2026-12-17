@@ -1472,6 +1472,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "forgeui-widgets"
+version = "0.1.0"
+dependencies = [
+ "forgeui-model",
+ "serde",
+]
+
+[[package]]
 name = "form_urlencoded"
 version = "1.2.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
