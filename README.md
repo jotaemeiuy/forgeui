@@ -89,6 +89,8 @@ The project is currently establishing its development environment, application a
 
 All features listed above are planned capabilities, not claims of existing functionality.
 
+See the [development roadmap](docs/ROADMAP.md) for the current state and implementation milestones.
+
 ## Project Philosophy
 
 - **Native first:** Build desktop applications using Rust and GPUI.
