@@ -16,3 +16,6 @@ edition = "2024"
 [dependencies]
 gpui = "0.3.0"
 gpui_platform = { version = "0.3.0", features = ["font-kit", "wayland", "x11"] }
+forgeui-model = { path = "crates/forgeui-model" }
+forgeui-widgets = { path = "crates/forgeui-widgets" }
+forgeui-core = { path = "crates/forgeui-core" }
